@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Profile 1": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Users\\WIN 11\\OneDrive\\Desktop\\APLI.exe\\C#\\NAFTAL.SOLISION\\NAFTAL.TST\\bin\\Debug\\net10.0-windows\\NAFTAL.TST.exe"
+    }
+  }
+}
